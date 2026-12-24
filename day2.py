@@ -35,3 +35,6 @@ print(b)
 """
 #Identifiers --> Names given to variables, functions, classes, modules.....
                  # They also follow the rules of variables....
+
+Zodiac = "Taurus"
+print(Zodiac)
