@@ -30,26 +30,47 @@ print(final)
 #DataTypes --> We have built in datatypes --> Numeric, Boolean, None, Sequences(collections) --> strings, List, Tupples, Dictionaries used for Mapping
 #Python by default allows type (Implicit)
 # Numeric --> int, float, complex
+
+#int
 age = 22
+print(age)
 print(type(age))
+
 #float --> discount, prices, scintific calculations, etc
 discount = 0.05
 price = 149.99
 temperature = 37.3
 print(type(price))
+
+
 #complex --> real and imaginary values.
 # but instead of i, we use j in data values for complex numbers in python
 data = 2 + 4j
 print(data)
 print(type(data))
+
+
 #Boolean --> Used for Validation
 valid = True
+print(valid)
+print(type(valid))
+
+
 # Typecasting --> Converting one type to another
 #int --> float, complex, boolean
 #Every built in datatype is a built-in function..
-b = 9.0
+
+age = 9
+b = float(age)
+c = float()
+d = complex(b)
 print(b)
+print(age)
 print(type(b))
+print(c)
+print(d)
+e = bool(d)
+print(e)
 
 c = float()
 print(c)
@@ -61,3 +82,31 @@ e = bool(age) # bool(anything) = True
 sai = True
 suraj = float(sai)
 print(suraj)
+
+
+#float
+score = 9.9 #float --> int
+a = int(score)
+print(a)
+print(type(a))
+
+b = complex(score)
+print(b) #float --> complex
+
+c = bool(score)
+print(c) #float --> boolean
+
+#boolean
+valid = True
+print(int(valid)) #boolean --> int
+print(float(valid)) #boolean --> float
+print(complex(valid)) # boolean --> complex
+
+#complex
+
+value = 42 + 10j
+print(int(value.real)) #complex --> int
+print(float(value.real))#complex --> float
+print(bool(value))#complex --> bool
+
+
